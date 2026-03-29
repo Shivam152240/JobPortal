@@ -1,0 +1,78 @@
+.register-container{
+    margin: 50px auto;
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: #f5f5f5;
+    width: 400px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.register-container form {
+    width: 100%;
+}
+.input1{
+    margin-bottom: 10px;
+    width: 100%;
+
+  
+ 
+}
+.input2{
+    margin-bottom: 10px;
+    width: 100%;
+    
+
+}
+.input1 input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.input2 input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.input1 input:focus{
+    outline: none;
+    border-color: #BAFFF5 !important;
+}
+.input2 input:focus{
+    outline: none;
+    border-color: #BAFFF5 !important;
+}
+.input1 input:hover{
+    outline: none;
+    border-color: #BAFFF5;
+}
+.input2 input:hover{
+    outline: none;
+    border-color: #BAFFF5;
+}
+.btn{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #496580 !important;
+    color: #fff !important;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.btn:hover{
+    background-color: #496580 !important;
+    color: #fff !important;
+}
+.login{
+    margin-bottom: 30px;
+    color: #496580;
+    font-weight: bold;
+}

@@ -1,0 +1,59 @@
+/* =====================
+   JOB CARD COMPONENT
+   ===================== */
+
+.job-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    border-radius: 14px;
+    background: #ffffff;
+    border: 1px solid #eef0f4;
+}
+
+.job-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.09);
+    border-color: #496580;
+}
+
+.job-title {
+    font-size: 1.25rem;
+    color: #1a1a2e;
+    font-weight: 700;
+}
+
+.company-name {
+    font-size: 0.95rem;
+    color: #666;
+}
+
+.salary-info {
+    font-size: 1.15rem;
+    letter-spacing: -0.5px;
+    font-weight: 700;
+}
+
+.extra-small {
+    font-size: 0.78rem;
+}
+
+.badge {
+    font-weight: 500;
+    padding: 6px 14px;
+    font-size: 0.83rem;
+}
+
+@media (max-width: 575px) {
+    .job-card {
+        padding: 18px 16px;
+    }
+
+    .job-title {
+        font-size: 1.05rem;
+    }
+
+    .salary-info {
+        font-size: 1rem;
+        text-align: left;
+        margin-top: 10px;
+    }
+}
