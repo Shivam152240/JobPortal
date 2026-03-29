@@ -35,7 +35,7 @@ const RecruiterDashboard = () => {
     const fetchMyJobs = async () => {
         setLoading(true);
         try {
-            const res = await axios.get('http://localhost:5000/api/jobs/my-jobs', config);
+            const res = await axios.get('/api/jobs/my-jobs', config);
             setJobs(res.data.jobs);
             setStats(prev => ({ ...prev, totalJobs: res.data.count }));
         } catch (err) {
@@ -48,7 +48,7 @@ const RecruiterDashboard = () => {
     const handlePostJob = async (e) => {
         e.preventDefault();
         try {
-            await axios.post('http://localhost:5000/api/jobs', newJob, config);
+            await axios.post('/api/jobs', newJob, config);
             alert('Job posted successfully!');
             setNewJob({
                 title: '',
@@ -69,7 +69,7 @@ const RecruiterDashboard = () => {
     const handleDeleteJob = async (id) => {
         if (window.confirm('Are you sure you want to delete this job?')) {
             try {
-                await axios.delete(`http://localhost:5000/api/jobs/${id}`, config);
+                await axios.delete(`/api/jobs/${id}`, config);
                 fetchMyJobs();
             } catch (err) {
                 alert('Delete failed');
@@ -80,7 +80,7 @@ const RecruiterDashboard = () => {
     const viewApplicants = async (job) => {
         setSelectedJob(job);
         try {
-            const res = await axios.get(`http://localhost:5000/api/applications/job/${job._id}`, config);
+            const res = await axios.get(`/api/applications/job/${job._id}`, config);
             setApplicants(res.data.applicants);
             setActiveTab('applicants');
         } catch (err) {
@@ -90,7 +90,7 @@ const RecruiterDashboard = () => {
 
     const updateStatus = async (appId, status) => {
         try {
-            await axios.put(`http://localhost:5000/api/applications/${appId}`, { status }, config);
+            await axios.put(`/api/applications/${appId}`, { status }, config);
             // Refresh applicants
             viewApplicants(selectedJob);
         } catch (err) {

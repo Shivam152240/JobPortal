@@ -34,7 +34,7 @@ const Jobs = () => {
                 if (filters[key]) queryParams.append(key, filters[key]);
             });
 
-            const response = await fetch(`http://localhost:5000/api/jobs?${queryParams.toString()}`);
+            const response = await fetch(`/api/jobs?${queryParams.toString()}`);
             const data = await response.json();
 
             if (data.success) {
